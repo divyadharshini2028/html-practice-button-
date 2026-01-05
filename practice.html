@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <table border="0" style="background-color: black;">
+        <tr  align="center" style="background-color: antiquewhite;">
+            <th width="100">days</th>
+            <td>mon</td>
+            <td>tues</td>
+            <td>wed</td>
+        </tr>
+        <tr style="background-color: antiquewhite;">
+            <th>status</th>
+            <td>closed</td>
+            <td>opened</td>
+            <td>opened</td>
+        </tr>
+    </table><br>
+
+<!-- go to next page -->
+    <a href="divya.html">
+        <button
+            style="background-color: rgb(108, 108, 146) ; color: aqua; border-radius: 5px; border-color: aquamarine;">
+            clickme</button>
+    </a><br><br>
+
+<!-- change text when click in same page -->
+    <button onclick="dosomething()">click</button>
+    <p id="greeting">hello</p>
+
+    <script>
+        function dosomething() {
+            document.getElementById("greeting").innerHTML = "welcome to html"
+        }
+    </script>
+</body>
+
+</html>
